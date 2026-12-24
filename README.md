@@ -18,4 +18,4 @@ Run `npm run build`. Vite creates the production files in `dist`.
 
 - Build command: `npm run build`
 - Publish directory: `dist`
-- Publish this 
+- Test github to slack notification
